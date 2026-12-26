@@ -2,9 +2,18 @@
 
 **用手机拍一段环绕视频，把眼前的场景变成可以转动、缩放的 3D 作品。**
 
-[下载 Android APK · 0.9.0 Alpha](https://github.com/JAK-SRC-TEC-ZAP-ABL/Gausora-Releases/releases/download/v0.9.0-alpha/Gausora-0.9.0-alpha.apk)　·　[版本与更新记录](https://github.com/JAK-SRC-TEC-ZAP-ABL/Gausora-Releases/releases)　·　[SHA-256 校验文件](https://github.com/JAK-SRC-TEC-ZAP-ABL/Gausora-Releases/releases/download/v0.9.0-alpha/Gausora-0.9.0-alpha.apk.sha256)
+[下载 Android APK · 0.10.0 Alpha](https://github.com/JAK-SRC-TEC-ZAP-ABL/Gausora-Releases/releases/download/v0.10.0-alpha/Gausora-0.10.0-alpha.apk)　·　[版本与更新记录](https://github.com/JAK-SRC-TEC-ZAP-ABL/Gausora-Releases/releases)　·　[SHA-256 校验文件](https://github.com/JAK-SRC-TEC-ZAP-ABL/Gausora-Releases/releases/download/v0.10.0-alpha/Gausora-0.10.0-alpha.apk.sha256)
 
 适用于 **Android 13 及以上、ARM64、支持 Vulkan 1.3** 的手机。当前为测试版，设备兼容性和生成效果仍在验证。请下载以 `.apk` 结尾的文件，已有用户建议直接覆盖安装，以保留本地作品。
+
+## 0.10.0 更新
+
+- 中央圆环用于对准主体，下方白球随拍摄方向逐段点亮。外圈暗段提示还没扫过的方向。小屏时白球在快门旁边。
+- 取景和相册按钮增加高光及按压反馈。轻触 3D 画面切换工具栏，双击选旋转中心。
+- 相机轨迹校正减少重复计算。最近一份相同录像、焦距及画质的有效缓存可跳过抽帧和定位，仍完整训练。缓存可随系统清理而失效。
+- 后台生成时返回拍摄页默认暂停预览，点「开启取景」可继续拍摄。
+
+白球表示手机朝向覆盖。请实际围绕主体走动，原地转身无法提供足够视差。没有方向传感器也可以手动录制。
 
 ## 第一次拍摄
 
